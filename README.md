@@ -21,7 +21,7 @@
 1.  Клонировать проект:
 
 ```bash
-git clone <REPO_URL>
+git clone https://gitlab.com/Hanaly-dev/crypto-service.git
 cd crypto_service
 
 2. Создать .env файл в корне проекта:
